@@ -1,0 +1,70 @@
+/* === Base === */
+:root {
+  --bg: #0f1724;
+  --text: #e8eef7;
+  --muted: #9aa4b2;
+  --accent: #1abc9c;
+  --accent2: #3498db;
+  font-family: Inter, sans-serif;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  padding: 20px;
+}
+
+/* Navigation */
+nav {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+nav a {
+  color: var(--muted);
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+nav a:hover {
+  background: #ffffff15;
+  color: white;
+}
+
+/* Container */
+.container {
+  max-width: 900px;
+  margin: auto;
+  background: #ffffff05;
+  padding: 20px;
+  border-radius: 12px;
+  backdrop-filter: blur(6px);
+}
+
+/* Gradient square example */
+.square {
+  width: 120px;
+  height: 120px;
+  background: linear-gradient(to right, #1abc9c, #3498db);
+  border-radius: 12px;
+}
+
+/* Image */
+img {
+  max-width: 100%;
+  border-radius: 10px;
+}
+
+/* Video */
+video {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* Footer */
+footer {
+  margin-top: 20px;
+  font-size: 14px;
+  color: var(--muted);
+  text-align: center;
+}
